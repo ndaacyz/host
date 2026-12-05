@@ -1,0 +1,142 @@
+[
+  {
+    "id": "5bfc0c5d-99d8-4dd8-a3f9-37042c7fcbd0",
+    "username": "ndaa",
+    "display_name": "",
+    "avatar_url": null,
+    "content": "hai",
+    "timestamp": "1796431208",
+    "room_id": "lobby",
+    "recipient": null,
+    "reply_to": null,
+    "edited": false,
+    "deleted": false,
+    "reactions": {},
+    "read_by": [
+      "ndaaa",
+      "ndaa22"
+    ]
+  },
+  {
+    "id": "14742ed6-476a-4318-a52b-9f8ed55ae0d0",
+    "username": "ndaa",
+    "display_name": "",
+    "avatar_url": null,
+    "content": "hai",
+    "timestamp": "1796431209",
+    "room_id": "lobby",
+    "recipient": null,
+    "reply_to": null,
+    "edited": false,
+    "deleted": false,
+    "reactions": {},
+    "read_by": [
+      "ndaaa",
+      "ndaa22"
+    ]
+  },
+  {
+    "id": "cb324d8e-2969-4d2b-9ead-2c4589e2f3b1",
+    "username": "ndaa",
+    "display_name": "",
+    "avatar_url": null,
+    "content": "hai",
+    "timestamp": "1796431210",
+    "room_id": "lobby",
+    "recipient": null,
+    "reply_to": null,
+    "edited": false,
+    "deleted": false,
+    "reactions": {},
+    "read_by": [
+      "ndaaa",
+      "ndaa22"
+    ]
+  },
+  {
+    "id": "0390bf70-3a2e-4f3f-9713-a0c2b3787a99",
+    "username": "ndaa2",
+    "display_name": "",
+    "avatar_url": null,
+    "content": "peler",
+    "timestamp": "1796431237",
+    "room_id": "lobby",
+    "recipient": null,
+    "reply_to": null,
+    "edited": false,
+    "deleted": false,
+    "reactions": {},
+    "read_by": [
+      "ndaaa",
+      "ndaa22"
+    ]
+  },
+  {
+    "id": "cc618243-ce7b-4788-9d69-04eb3df2d7eb",
+    "username": "ndaa",
+    "display_name": "",
+    "avatar_url": null,
+    "content": "kamu peler",
+    "timestamp": "1796431242",
+    "room_id": "lobby",
+    "recipient": null,
+    "reply_to": null,
+    "edited": false,
+    "deleted": false,
+    "reactions": {},
+    "read_by": [
+      "ndaaa",
+      "ndaa22"
+    ]
+  },
+  {
+    "id": "9e014bd9-1178-4216-98ba-6d1a30d8e3d4",
+    "username": "ndaa",
+    "display_name": "",
+    "avatar_url": null,
+    "content": "kamu yang peler",
+    "timestamp": "1796431249",
+    "room_id": "lobby",
+    "recipient": null,
+    "reply_to": null,
+    "edited": false,
+    "deleted": false,
+    "reactions": {},
+    "read_by": [
+      "ndaaa",
+      "ndaa22"
+    ]
+  },
+  {
+    "id": "b224c1ab-ce0b-4eb0-a89b-c2900490e7a1",
+    "username": "ndaaa",
+    "display_name": "ndaaa",
+    "avatar_url": null,
+    "content": "",
+    "timestamp": "1796432285",
+    "room_id": "lobby",
+    "recipient": null,
+    "reply_to": null,
+    "edited": false,
+    "deleted": true,
+    "reactions": {},
+    "read_by": [
+      "ndaa22"
+    ]
+  },
+  {
+    "id": "9a4c2b63-c17b-4e9a-bc56-0f40bac5f6b7",
+    "username": "ndaaa",
+    "display_name": "ndaaa",
+    "avatar_url": null,
+    "content": "haia",
+    "timestamp": "1796432314",
+    "room_id": "6b1c40b3-3486-4252-bf44-db5d304c9b41",
+    "recipient": null,
+    "reply_to": null,
+    "edited": true,
+    "deleted": false,
+    "reactions": {},
+    "read_by": []
+  }
+]

@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ruang Chat</title>
+    <link rel="stylesheet" href="/style.css">
+  </head>
+  <body>
+    <main class="shell">
+      <section id="auth-panel" class="card auth-card">
+        <h1>Ruang Chat</h1>
+        <p>Masuk atau buat akun untuk mulai mengobrol.</p>
+        <form id="auth-form">
+          <label for="username">Username</label>
+          <input id="username" name="username" autocomplete="username" required maxlength="32">
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" autocomplete="current-password" required minlength="8">
+          <div class="actions">
+            <button type="submit">Login</button>
+            <button type="button" class="secondary" id="register-button">Daftar</button>
+          </div>
+        </form>
+        <p id="auth-error" class="error" role="alert"></p>
+      </section>
+
+      <section id="chat-panel" class="chat-layout hidden">
+        <aside class="sidebar card">
+          <div class="profile-heading">
+            <div id="profile-avatar" class="avatar">?</div>
+            <div>
+              <strong id="welcome"></strong>
+              <span id="connection-status" class="status">Menghubungkan…</span>
+            </div>
+          </div>
+
+          <section class="side-section">
+            <h2>Profil</h2>
+            <form id="profile-form">
+              <label for="display-name">Nama tampilan</label>
+              <input id="display-name" maxlength="40" required>
+              <label for="avatar-url">URL avatar (opsional)</label>
+              <input id="avatar-url" type="url" placeholder="https://…">
+              <button type="submit" class="full-width">Simpan profil</button>
+            </form>
+          </section>
+
+          <section class="side-section">
+            <h2>Ruang</h2>
+            <div id="room-list" class="item-list"></div>
+            <form id="create-room-form" class="compact-form">
+              <label for="room-name">Buat ruang</label>
+              <input id="room-name" maxlength="32" placeholder="Nama ruang" required>
+              <label class="inline-label">
+                <input id="room-private" type="checkbox">
+                Ruang privat
+              </label>
+              <button type="submit" class="full-width">Buat ruang</button>
+            </form>
+            <form id="invite-form" class="compact-form hidden">
+              <label for="invite-username">Undang username</label>
+              <input id="invite-username" maxlength="32" required>
+              <button type="submit" class="full-width secondary">Undang ke ruang</button>
+            </form>
+          </section>
+
+          <section class="side-section">
+            <h2>Pesan langsung</h2>
+            <form id="dm-form" class="compact-form">
+              <label for="dm-username">Username</label>
+              <input id="dm-username" maxlength="32" required>
+              <button type="submit" class="full-width">Buka percakapan</button>
+            </form>
+          </section>
+
+          <section class="side-section">
+            <h2>Online</h2>
+            <ul id="online-users" class="online-list"></ul>
+          </section>
+
+          <div class="sidebar-actions">
+            <button type="button" id="notifications-button" class="secondary full-width">Aktifkan notifikasi</button>
+            <button type="button" id="logout-button" class="secondary full-width">Keluar</button>
+          </div>
+          <p id="sidebar-error" class="error" role="alert"></p>
+        </aside>
+
+        <section class="conversation card">
+          <header class="conversation-header">
+            <div>
+              <h1 id="conversation-title">Lobby</h1>
+              <p id="conversation-subtitle">Pesan umum</p>
+            </div>
+            <form id="search-form" class="search-form">
+              <label class="sr-only" for="search-input">Cari pesan</label>
+              <input id="search-input" maxlength="100" placeholder="Cari pesan">
+              <button type="submit" class="secondary">Cari</button>
+              <button type="button" id="clear-search" class="secondary">Reset</button>
+            </form>
+          </header>
+          <p id="typing-status" class="typing-status" aria-live="polite"></p>
+          <ol id="messages" aria-live="polite"></ol>
+          <p id="reply-context" class="reply-context hidden"></p>
+          <form id="message-form" class="message-form">
+            <label class="sr-only" for="message-input">Pesan</label>
+            <input id="message-input" maxlength="2000" placeholder="Tulis pesan…" required>
+            <button type="submit">Kirim</button>
+          </form>
+          <p id="chat-error" class="error" role="alert"></p>
+        </section>
+      </section>
+    </main>
+    <script src="/app.js" defer></script>
+  </body>
+</html>

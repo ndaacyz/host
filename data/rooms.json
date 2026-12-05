@@ -1,0 +1,45 @@
+[
+  {
+    "id": "lobby",
+    "name": "Lobby",
+    "created_by": "system",
+    "members": [
+      "ndaaa",
+      "ndaa22"
+    ],
+    "is_private": false,
+    "created_at": "1796432187"
+  },
+  {
+    "id": "6b1c40b3-3486-4252-bf44-db5d304c9b41",
+    "name": "tes1",
+    "created_by": "ndaaa",
+    "members": [
+      "ndaaa"
+    ],
+    "is_private": false,
+    "created_at": "1796432305"
+  },
+  {
+    "id": "65453187-0219-4840-8441-c4f0faffa57f",
+    "name": "tes2",
+    "created_by": "ndaaa",
+    "members": [
+      "ndaaa",
+      "ndaa",
+      "ndaa22"
+    ],
+    "is_private": true,
+    "created_at": "1796432327"
+  },
+  {
+    "id": "2746106c-001f-4c21-ac67-e2753ac6d5fa",
+    "name": "ndaa22",
+    "created_by": "ndaaa",
+    "members": [
+      "ndaaa"
+    ],
+    "is_private": false,
+    "created_at": "1796432386"
+  }
+]
